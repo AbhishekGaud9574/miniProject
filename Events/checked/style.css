@@ -1,0 +1,19 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,body{
+  height: 100%;
+  width: 100%;
+}
+.container{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-color: beige;
+}
+.listItems{
+  background-color: aqua;
+  cursor: pointer;
+}

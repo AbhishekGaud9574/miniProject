@@ -1,0 +1,43 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body,html{
+  height: 100%;
+  width: 100%;
+}
+.info {
+  display: flex;
+  justify-content: space-between;
+  background-color: rgba(255, 228, 196, 0.774);
+  padding: 20px;
+  user-select: none;
+}
+.info h3 {
+  color: cadetblue;
+}
+.container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  position: absolute;
+  margin: 0 40%;
+  top: 90px;
+  user-select: none;
+}
+.circle{
+  display: flex;
+  gap: 15px;
+  position: absolute;
+  top: 80px;
+}
+.circles{
+  background-color: aqua;
+  width: 40px;
+  height: 40px;
+  border-radius: 100%;
+  display: grid;
+  place-content: center;
+}

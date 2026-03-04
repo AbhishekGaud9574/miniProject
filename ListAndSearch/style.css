@@ -1,0 +1,54 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body,
+html {
+  width: 100%;
+  height: 100%;
+  background-color: #ffffff;
+}
+.container {
+  max-width: 40rem;
+  background-color: #f4f4f4;
+  width: 100%;
+  margin: 50px auto;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 50px;
+  gap: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.356);
+}
+.container #searchInput {
+  padding: 12px 10px;
+  width: 100%;
+  border: 1px solid rgba(0, 0, 0, 0.18);
+  border-radius: 5px;
+  background-color: #fefefe;
+}
+.userContainer{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.userContainer .userItems{
+  display: flex;
+  width: 100%;
+  gap: 20px;
+}
+.userContainer .userItems img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;  
+  object-position: top;
+}
+.userContainer .userItems .userDetails h3{
+  font-size: 17px;
+}
+.userContainer .userItems .userDetails p{
+  font-size: 14px;
+}

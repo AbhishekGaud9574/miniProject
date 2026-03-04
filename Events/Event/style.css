@@ -1,0 +1,42 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body,
+html {
+  height: 100%;
+  width: 100%;
+}
+/* .grandParent{
+  padding: 100px;
+  background-color: black;
+  color: white;
+}
+.parent{
+  margin: 30px;
+  padding: 70px;
+  background-color: brown;
+  color: white;
+}
+.child{
+  padding: 50px;
+  background-color: aqua;
+  margin: 60px;
+} */
+
+.container {
+  background-color: black;
+  display: flex;
+  flex-wrap: wrap;
+  padding: 50px;
+  gap: 5px;
+}
+.box {
+  background-color: aqua;
+  text-align: center;
+  height: 60px;
+  width: 60px;
+  border-radius: 100%;
+  user-select: none;
+}
